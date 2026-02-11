@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+      <head>
+          
+      </head>
+      <body>
+         <h1 style="text-align: center; color:blue;">Table</h1>
+         <div style="height:150px; width:300px; background:violet;border:1px solid;margin:auto; padding:10px;">
+           <label>Table Number:</label><input value="" id="data"><br><br>
+           <input type="button" value="summit" onclick="getTable()">
+         </div>
+         <div id="output" value="200" style="height:200px;width:300px;
+               </div>
+         <script>
+               function getTable{
+                        alert(1);
+                        var tableNumber=Number(document.getElementById("data").value)
+                        var result="";
+                        for(let i=1; i<=10; i++){
+                           result += i+"*"+tableNumber+"="+(i*tableNumber)+"\n";
+                          document.getElementById("output").innerText=result;
+
+
+}
+
+         </script>
+      </body>
+ 
+</html>
+
+
+
+
+var a=[];
+a[0]=10;
+a[1]=20;
+a[2]=30;
+a[3]=40;
+var total=0;
+total=a[0]+a[1];
+
+console.log(total);
+var a=[];
+var total=0;
+for(let j=0,i=0;i<1000;i=i+10,j++)
+{
+    a[j]=i;
+}
+for(let k=0;k<a.length;k++)
+{
+    total=total+a[k];
+}
+console.log(total);
+
+
+let marks=[90,80,90,76,84];
+let total=0;
+for(let i=0;i<marks.length;i++){
+    total += marks[i];
+}
+let average=total/marks.length;
+console.log("Mark:",marks);
+console.log("total:",total);
+console.log("average:",average)
+
+
+
+
+
+
+
+

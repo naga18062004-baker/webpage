@@ -1,0 +1,110 @@
+.logo{
+      display:flex;gap:8px;
+      font-size: 20px;
+  font-weight: bold;
+      align-item:center;
+}
+.align1{
+      text-align:right;
+      spacing:30px;
+      padding:30px 40px;
+      margin:10px;
+      display:flex;
+      justify-content:space-between;
+      background-color:white;
+      box-shadow:0 2px 3px;
+   }
+.align2{
+      text-align:center;
+      
+      padding:10px;
+}
+.container1{
+    display:flex;
+    
+    
+    padding:30px;
+    margin:10px;
+}
+.firstflex{
+    flex:1;
+}
+.secondflex{
+   flex:1;
+}
+.feat{
+  text-align:center;
+  
+}
+.photo{
+   display:flex;
+}
+.align4{
+  text-align:center;
+  
+}
+.align5{
+  text-align:center;
+  
+}
+.align6{
+  text-align:center;
+  
+}
+.wholepic{
+  display:flex;
+  display-postion:static;
+  height:600px;
+  padding:10px;
+  justify-content:center;
+  align:center;
+  margin:10px;
+  text-align:center;
+  
+}
+.photo2{
+    display-postion:relative;
+    border:2px solid;
+    height:400px;
+    float:left;
+    width:200px;
+    
+}
+.photo3{
+    display-postion:static;
+    border:2px solid;
+    float:left;
+    height:400px;
+    margin-top:50px;
+    width:200px;
+    justify-content:center;
+}
+.photo4{
+    display-postion:absolute;
+    border:2px solid;
+    float:left;
+    height:400px;
+    margin-top:100px;
+    width:200px;
+}
+.align7{
+    text-align:center;
+}
+.lastbox{
+    width:1250px;
+    height:350px;
+    background-color:blue;
+    display:1 flex
+     flex-wrap:wrap;
+    
+ }
+.last{
+   text-align:center;
+  }
+.final{
+   width:1250;
+   background-color:black;
+   height:100px;
+   display: 1 flex;
+   flex-wrap:wrap;
+}
